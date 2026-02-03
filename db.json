@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Jenn",
+      "email": "admin@prueba.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": "66c6",
+      "nombre": "Juan Diaz",
+      "email": "juan@prueba.com",
+      "password": "12345",
+      "role": "user"
+    },
+    {
+      "id": "c953",
+      "nombre": "Carlos",
+      "email": "carlos@prueba.com",
+      "password": "789456",
+      "role": "user"
+    },
+    {
+      "id": "7e15",
+      "nombre": "Samantha",
+      "email": "saman@gmail.com",
+      "password": "147852",
+      "role": "user"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "4275",
+      "title": "barrera",
+      "description": "dfdsfbvfdb",
+      "state": "progreso"
+    },
+    {
+      "id": "de3d",
+      "title": "COmer helado",
+      "description": "hdushdfvhds",
+      "state": "terminada"
+    }
+  ]
+}
